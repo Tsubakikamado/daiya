@@ -6,9 +6,11 @@ Time-distance diagrams for railway lines, in the browser. Enter the stations and
 
 ![Madrid–Barcelona example with two conflicts](docs/screenshot.png)
 
+**[Open it in your browser](https://tsubakikamado.github.io/daiya/)**
+
 ## Run it
 
-Download the repository and open `index.html`. There is nothing to install or build. Your line is kept in the browser, and you can save it to a JSON file.
+Use it [online](https://tsubakikamado.github.io/daiya/), or download the repository and open `index.html`. There is nothing to install or build. Your line is kept in the browser, and you can save it to a JSON file.
 
 Two examples are included:
 
